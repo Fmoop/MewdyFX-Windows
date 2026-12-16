@@ -1,0 +1,8 @@
+MewdyFX freeware terms
+Copyright 2026 MewdyFX
+
+You may download, install and use this plugin free of charge to make music, including music you release commercially. You keep the rights to your own recordings. You may keep backup copies for your use.
+
+OpenMPC may convert, host and distribute the release packages and display the supplied catalog text and preview media for this plugin. Please link to the release page for other downloads.
+
+The source code remains private. No permission to sell the plugin, distribute modified copies or use the MewdyFX branding for a different product is granted. Third-party components retain their own licences. These terms do not limit rights granted by applicable law.
