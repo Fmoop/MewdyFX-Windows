@@ -8,9 +8,9 @@ Fixes visibility of DELAY L DIV, DELAY R DIV and MOD DIV on GLOBAL. Preserves al
 
 Developer-reported native testing on Windows 11 x64 / MPC Desktop 3.11.0: 10/10 functional checks passed on 16 December 2026. See [TESTING-WINDOWS.md](TESTING-WINDOWS.md). No new CPU, long-duration or automation-specific benchmark is claimed.
 
-The Windows release is being migrated. Until the new asset is published and verified, use the [original Windows RC1 asset now hosted with the B1040 release](https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1040/MewdyFX-1041-Windows-x64-RC1.zip).
+**[Download MewdyFX 1.0.1041 RC1 for Windows x64](https://github.com/Fmoop/MewdyFX-Windows/releases/download/v1.0.1041-rc1/MewdyFX-1041-Windows-x64-RC1.zip)** (28,276,535 bytes). GitHub's published SHA-256 and size match the original RC1 asset; independent downloaded-file verification can be performed with [Verify-Migration.ps1](Verify-Migration.ps1).
 
-[Windows RC1 releases](https://github.com/Fmoop/MewdyFX-Windows/releases) · [SHA-256](SHA256SUMS.txt)
+[Windows RC1 release](https://github.com/Fmoop/MewdyFX-Windows/releases/tag/v1.0.1041-rc1) · [SHA-256](SHA256SUMS.txt)
 
 ## Installation
 
